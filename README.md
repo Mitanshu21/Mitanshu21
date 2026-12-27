@@ -1,24 +1,25 @@
-# Hi, I'm Mitanshu (Mit)
+# Mitanshu Patel
 
-Full-stack TypeScript engineer in Bengaluru. I build production AI products: LLM pipelines (Gemini, Claude API), image generation (fal.ai) and audio (ElevenLabs, Suno), with Node.js backends and Android apps around them.
+Senior full-stack engineer with 5+ years of experience, based in Bengaluru. I design and ship AI-native products end to end: TypeScript frontends and APIs, Node.js and PostgreSQL backends, Android apps, and the LLM, image and audio pipelines behind them.
 
-Most recently Full-Stack Lead and Front-End Architect at Indidino Ventures (Feb 2025 to Aug 2026), working with the founders on technical direction and what to build next.
+Most recently **Full-Stack Lead and Front-End Architect at Indidino Ventures** (Feb 2025 to Aug 2026), setting technical direction and feature priorities with the founders.
 
-**Open to remote AI and engineering roles at small AI startups.** Reach me at: <!-- add LinkedIn or email -->
+**Open to remote senior and lead roles at AI startups.** Contact: <!-- add LinkedIn or email -->
 
-## What I work on
+## What I've built in production
 
-- **AI product pipelines:** LLM, image and audio generation wired into real apps
-- **Indic-language content:** transliteration, multilingual search, media generation
-- **Stack:** TypeScript, React / Next.js, Svelte, tRPC, Node.js, PostgreSQL, AWS, GitHub Actions, Android
+- **Generative AI pipelines:** LLMs (Gemini, Claude API) combined with image generation (fal.ai) and voice and music (ElevenLabs, Suno) to produce media for consumer apps
+- **Multilingual search for Indic languages:** transliteration and Elasticsearch search across scripts
+- **Enterprise AI products:** AI-native products for large retail and banking clients
+- **Infrastructure and delivery:** AWS, DigitalOcean and Hetzner, CI/CD with GitHub Actions
 
-## Open source
+## Stack
 
-Fixing bugs in AI developer tools: [LangGraph.js](https://github.com/langchain-ai/langgraphjs), [assistant-ui](https://github.com/assistant-ui/assistant-ui), [Langfuse](https://github.com/langfuse/langfuse), [OpenLIT](https://github.com/openlit/openlit).
-<!-- Replace each link with your PR link once it's open. -->
+TypeScript · React / Next.js · Svelte · tRPC · Node.js · PostgreSQL · Elasticsearch · Android · AWS · GitHub Actions
 
-## Things I build
+## Experience
 
-- [Aside Launcher](https://github.com/Mitanshu21/aside-launcher): a minimal Android launcher where anything on your mind goes to your AI assistant or into a note. Kotlin, zero dependencies, about 85 KB.
-- [Continue Watching for Android TV](https://github.com/Mitanshu21/android-tv-continue-watching): everything you were watching across streaming apps on one screen, YouTube included. Java.
-- [Goals](https://github.com/Mitanshu21/goal): a tasks and goals app with natural-language input that backs up to your own Google Drive, no server. React, TypeScript, PWA.
+- **Indidino Ventures:** Full-Stack Lead and Front-End Architect (2025 to 2026)
+- **Truvett Solutions:** Senior Engineer
+- **Brainerhub Solution** and **Bacancy Technologies**
+- B.Tech in Computer Engineering, Dharmsinh Desai University (2022)
